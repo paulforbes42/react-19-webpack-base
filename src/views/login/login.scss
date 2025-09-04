@@ -1,0 +1,12 @@
+.login-view {
+  position: relative;
+  height: 100vh;
+
+  .card {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 30em;
+  }
+}
