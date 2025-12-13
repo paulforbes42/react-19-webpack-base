@@ -1,0 +1,43 @@
+# Cursor Rules for React 19 Webpack Base
+
+## IMPORTANT: Read Documentation First
+
+Before making any changes to this codebase, you MUST read and understand the following documentation files:
+
+1. **AI_AGENT_GUIDE.md** - Start here! Contains step-by-step instructions for common tasks, file naming rules, code patterns, and testing requirements.
+2. **ARCHITECTURE.md** - Understand the project structure, routing, state management, and design patterns.
+3. **DEVELOPMENT.md** - Review development workflows, code conventions, and best practices.
+
+These files contain critical information about:
+- File naming conventions (kebab-case for files, PascalCase for components)
+- Testing requirements (100% coverage is mandatory)
+- Code patterns and import organization
+- Project structure and folder organization
+
+## Key Rules
+
+- **File naming**: All files must use kebab-case (e.g., `page-header.jsx`, not `PageHeader.jsx`)
+- **Test coverage**: 100% code coverage is required - every component/view/hook/context must have tests
+- **Default exports**: Components use default exports, not named exports
+- **Import order**: React → third-party → local components → styles
+- **Test files**: Every component must have a corresponding `.test.jsx` file in the same folder
+
+## When Starting a Task
+
+1. Read `AI_AGENT_GUIDE.md` for the specific task you're performing
+2. Check existing similar code for patterns
+3. Follow the examples listed in the guide
+4. Ensure 100% test coverage
+5. Run `npm run lint` to check for errors
+
+## Project Context
+
+This is a React 19 SPA with:
+- Webpack for bundling
+- React Router 7 for routing
+- Bootstrap/Bootswatch for styling
+- Jest with 100% coverage requirement
+- ESLint for code quality
+
+Refer to the documentation files for detailed information about conventions and patterns.
+

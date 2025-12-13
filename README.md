@@ -17,6 +17,16 @@ Web optimized and ready to develop Single Page Application (SPA).
 * Linter
 * Unit Testing
 
+# Documentation
+
+For detailed information about this project, see the following documentation:
+
+* **[ARCHITECTURE.md](./ARCHITECTURE.md)** - Project architecture, structure, and design patterns
+* **[DEVELOPMENT.md](./DEVELOPMENT.md)** - Development workflow, conventions, and best practices
+* **[AI_AGENT_GUIDE.md](./AI_AGENT_GUIDE.md)** - Guide for AI agents working with this codebase
+
+> **Note for AI Agents**: This project includes a `.cursorrules` file that provides instructions for AI-assisted development. Cursor and similar AI coding assistants will automatically reference this file.
+
 # Development
 
 ## Run Locally
